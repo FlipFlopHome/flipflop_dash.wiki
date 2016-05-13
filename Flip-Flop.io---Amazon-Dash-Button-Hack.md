@@ -1,1 +1,32 @@
-Welcome to the flipflop_dash wiki!
+# Flip-Flop.io on Dash
+
+This all started when a saw a post on an Amazon Dash Button teardown.  
+(http://www.edn.com/design/consumer/4441569/Teardown--Amazon-Dash-Button-is-the-ultimate-in-consumer-convenience)
+
+You may already know that the Dash cost only $5!  
+We went crazy when we saw how cheap it was and what the possibilities could be by using this little device...
+
+I'm not totally certain of this, but I think you need to be an Amazon Prime member in order to be able to purchase the Dash Button. No big deal, they offer a one month trial for free. I also enjoyed a month of free video streaming and free shipping 😄 
+
+So anyway, we purchased a few of these to thinker with... So it begins!!!
+
+# Introduction
+
+The Dash hardware is quite powerful, it has a ST Micro MCU (STM32F205RG) running at 120MHz.  
+Also for the WiFi part, a Broadcom module is used, a BCM43362 2.4 GHz 802.11b/g/n Wi-Fi module.  
+The board include a nice Flash memory, Micron Technology M25P16 16 Mbit SPI serial interface.  
+
+Another interesting feature is the integrated microphone. It's an InvenSense INMP441 MEMS microphone.  
+
+The board power supply is a DC/DC boost circuit based on TI TPS6120x (most likely the 3.3V version).  
+The power supply convert the 1.5V AAA battery voltage to a 3.3V output voltage. The dash get turned on when a user presses the button. There is a D-FlipFlop (not a flip-flop.io, anyway not yet...) that latches when the button is pressed. The D-FlipFlop state is used to keep the DC/DC supply active.  
+The power gets cutoff by a digital output from the MCU that is connected to the *Clear Input* of the D-FlipFlop.
+
+In the next sections we will go more into details on all that was discovered during our reverse engineering.  
+
+Taking a break now... More to come... 😎   
+
+
+
+
+
