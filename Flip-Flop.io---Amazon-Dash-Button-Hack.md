@@ -1,6 +1,6 @@
 # Flip-Flop.io on Dash
 
-This all started when a saw a post on an Amazon Dash Button teardown.  
+This all started when I saw a post on an Amazon Dash Button teardown.  
 (http://www.edn.com/design/consumer/4441569/Teardown--Amazon-Dash-Button-is-the-ultimate-in-consumer-convenience)
 
 You may already know that the Dash cost only $5!  
