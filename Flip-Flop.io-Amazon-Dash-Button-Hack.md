@@ -10,6 +10,8 @@ I'm not totally certain of this, but I think you need to be an Amazon Prime memb
 
 So anyway, we purchased a few of these to thinker with... So it begins!!!
 
+![Image of the Tide Dash](https://cloud.githubusercontent.com/assets/11689139/15254878/0328eaa0-1907-11e6-89e8-03111d9e5ba3.JPG)
+
 # Introduction
 
 The Dash hardware is quite powerful, it has a ST Micro MCU (STM32F205RG) running at 120MHz.  
