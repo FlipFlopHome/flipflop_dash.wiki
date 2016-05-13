@@ -28,6 +28,26 @@ In the next sections we will go more into details on all that was discovered dur
 
 Taking a break now... More to come... 😎   
 
+# Teardown
+
+You will need the following tools:
+
+* Torx T5 screw driver
+* Utility knife
+* Flat screw driver
+
+## Steps
+
+1- First you want to remove the black plastic holder. This is pretty easy to remove.  
+
+![Image of the Tide Dash](https://cloud.githubusercontent.com/assets/11689139/15254878/0328eaa0-1907-11e6-89e8-03111d9e5ba3.JPG)
+
+2- 
+
+![Step 2](https://cloud.githubusercontent.com/assets/11689139/15254906/18eca0d4-1907-11e6-81c8-adf33ebfaa32.JPG)
+
+3-
+
 
 
 
