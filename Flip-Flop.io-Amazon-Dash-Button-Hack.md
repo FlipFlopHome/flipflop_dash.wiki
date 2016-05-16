@@ -48,6 +48,27 @@ You will need the following tools:
 
 3-
 
+![Step 3](https://cloud.githubusercontent.com/assets/11689139/15254909/18f48e8e-1907-11e6-9b2b-f2582195ae56.JPG)
+
+4-
+
+![Step 4](https://cloud.githubusercontent.com/assets/11689139/15254910/18f7ad76-1907-11e6-83a0-4f9180370c6c.JPG)
+!{Step 4.1](https://cloud.githubusercontent.com/assets/11689139/15254907/18f1fa7a-1907-11e6-9b71-dfae9ded6330.JPG)
+
+5-
+
+![Step 5](https://cloud.githubusercontent.com/assets/11689139/15254908/18f2737e-1907-11e6-85eb-73774326ae8c.JPG)
+![Step 5.1](https://cloud.githubusercontent.com/assets/11689139/15254900/18c76a80-1907-11e6-90d5-8eca836d1c84.JPG)
+
+6-
+
+![Step 6](https://cloud.githubusercontent.com/assets/11689139/15254904/18ccebae-1907-11e6-8674-af111cf82f18.JPG)
+![Step 6.1](https://cloud.githubusercontent.com/assets/11689139/15254901/18cb961e-1907-11e6-8698-20cef8defd7c.JPG)
+
+7-
+
+![Step 7](https://cloud.githubusercontent.com/assets/11689139/15254903/18ccee92-1907-11e6-8f9e-6c1271713f7c.JPG)
+
 
 
 
