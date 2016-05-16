@@ -24,9 +24,7 @@ The board power supply is a DC/DC boost circuit based on TI TPS6120x (most likel
 The power supply convert the 1.5V AAA battery voltage to a 3.3V output voltage. The dash get turned on when a user presses the button. There is a D-FlipFlop (not a flip-flop.io, anyway not yet...) that latches when the button is pressed. The D-FlipFlop state is used to keep the DC/DC supply active.  
 The power gets cutoff by a digital output from the MCU that is connected to the *Clear Input* of the D-FlipFlop.
 
-In the next sections we will go more into details on all that was discovered during our reverse engineering.  
-
-Taking a break now... More to come... 😎   
+In the next sections we will go more into details on all that was discovered during our reverse engineering.   
 
 # Teardown
 
